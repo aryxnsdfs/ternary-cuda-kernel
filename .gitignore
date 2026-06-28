@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# CUDA / native build artifacts
+*.dll
+*.exe
+*.lib
+*.exp
+*.obj
+*.pdb
+*.ncu-rep
+
+# Proprietary kernel source (kept out of this public repo)
+ternary_matmul.cu
+build.sh
